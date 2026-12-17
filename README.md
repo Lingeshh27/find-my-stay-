@@ -1,8 +1,8 @@
 # Find My Stay — Full Stack Hotel Listing App
 
 ## Live Demo
-- Frontend: http://localhost:5174 (local)
-- Backend: http://localhost:5002/api/hotels
+- Frontend: http://localhost:5173 (local)
+- Backend: http://localhost:5000/api/hotels
 
 ## Tech Stack
 - Frontend: ReactJS, Redux Toolkit, Tailwind CSS
